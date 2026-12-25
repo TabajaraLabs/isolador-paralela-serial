@@ -11,7 +11,7 @@ Duas placas para proteger as portas do computador ao trabalhar com gravadores, J
 ![Placa da serial](docs/isolador_serial_placa_v1.04.png)
 
 ## Documentação
-Funcionamento, jumper de direção, alimentação, limitações e lista de componentes estão no [LEIA-ME](LEIA-ME_isolador_v1.04.md). Os esquemas em PDF estão em [`paralela/`](paralela) e [`serial/`](serial).
+Funcionamento, jumper de direção, alimentação, limitações e lista de componentes estão no [LEIA-ME](LEIA-ME_isolador_v1.05.md). Os esquemas em PDF estão em [`paralela/`](paralela) e [`serial/`](serial).
 
 ## Licença
 [Creative Commons Atribuição-NãoComercial 4.0 Internacional](LICENSE) (CC BY-NC 4.0). Tabajara Labs.
